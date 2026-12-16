@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reality-matrix-lab"
+version = "0.1.0"
+description = "Adversarial latent-reality reconstruction experiments"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[project.scripts]
+reality-matrix = "reality_matrix.cli:main"
+
+[tool.setuptools]
+packages = ["reality_matrix"]
